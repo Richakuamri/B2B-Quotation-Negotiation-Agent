@@ -1,0 +1,7 @@
+sku,description,warehouse,available,weight_kg,units_per_pallet,unit_cost
+SKU-100,Industrial Safety Gloves,Chennai,500,0.25,400,110
+SKU-100,Industrial Safety Gloves,Bengaluru,300,0.25,400,110
+SKU-200,LED Panel Light 24W,Chennai,80,1.2,100,420
+SKU-200,LED Panel Light 24W,Hyderabad,160,1.2,100,420
+SKU-300,Packaging Tape 48mm,Mumbai,1200,0.18,600,32
+SKU-300,Packaging Tape 48mm,Chennai,400,0.18,600,32
