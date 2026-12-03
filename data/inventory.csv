@@ -1,5 +1,5 @@
-sku,product_name,warehouse,available_quantity
-SKU-100,Industrial Safety Gloves,Chennai,500
-SKU-200,LED Panel Light 24W,Chennai,300
-SKU-300,Office Chair,Delhi,150
-SKU-400,Wireless Mouse,Mumbai,400
+sku,description,warehouse,available,weight_kg,units_per_pallet
+SKU-100,Industrial Safety Gloves,Chennai,500,0.2,100
+SKU-200,LED Panel Light 24W,Chennai,300,1.5,20
+SKU-300,Office Chair,Delhi,150,12,5
+SKU-400,Wireless Mouse,Mumbai,400,0.3,50
